@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SRUTAM Solution provides enterprise eLearning development, corporate training solutions, LMS integration, and SCORM-compliant courses for global organizations. Custom learning strategies that drive performance.">
+  <meta name="keywords" content="eLearning development, corporate training, LMS integration, SCORM training, instructional design, digital learning, employee training, learning management system, compliance training, video-based learning, microlearning, localization services">
+  <meta name="author" content="SRUTAM Solution">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="SRUTAM Solution — Enterprise eLearning Development & Corporate Training">
+  <meta property="og:description" content="Custom eLearning development and corporate training solutions tailored to your industry. LMS integration, SCORM compliance, and 30+ language support.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://srutamsolution.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SRUTAM Solution — Enterprise eLearning Development">
+  <meta name="twitter:description" content="Custom eLearning development and corporate training solutions for enterprises.">
+  <title>SRUTAM Solution — Enterprise eLearning Development & Corporate Training Solutions</title>
+  <link rel="canonical" href="https://srutamsolution.com">
+
+  <!-- ── FONTS (Montserrat = Gotham alternative, Nunito = Avenir alternative) ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Nunito:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- ── STYLESHEETS (load order matters) ── -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- ── SCHEMA MARKUP ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SRUTAM Solution",
+    "url": "https://srutamsolution.com",
+    "logo": "https://srutamsolution.com/assets/Logo.png",
+    "description": "Enterprise eLearning development and corporate training solutions",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Innovation Drive, Tech Park, Suite 400",
+      "addressCountry": "US"
+    },
+    "contact": {
+      "@type": "ContactPoint",
+      "contactType": "Customer Service",
+      "telephone": "+1-555-012-6789",
+      "email": "hello@srutamsolution.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/srutam-solution",
+      "https://twitter.com/srutamsolution"
+    ]
+  }
+  </script>
+
+  <!-- ── SERVICE SCHEMA MARKUP ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "eLearning Development",
+    "description": "Custom interactive eLearning modules and courses engineered for enterprise learning",
+    "provider": {
+      "@type": "Organization",
+      "name": "SRUTAM Solution"
+    },
+    "areaServed": "Worldwide"
+  }
+  </script>
+
+  <style>
+    /* Shake animation for form validation */
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20%       { transform: translateX(-8px); }
+      40%       { transform: translateX(8px); }
+      60%       { transform: translateX(-5px); }
+      80%       { transform: translateX(5px); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════
+     NAVIGATION
+═════════════════════════════════════════════════════════ -->
+<header>
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo" aria-label="SRUTAM Solution Home">
+      <img src="assets/Logo.png" alt="SRUTAM Solution Logo" class="nav__logo-img nav__logo-img--light" />
+      <img src="assets/White Logo.png" alt="SRUTAM Solution Logo" class="nav__logo-img nav__logo-img--dark" />
+    </a>
+
+    <ul class="nav__links" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#capabilities">Solutions</a></li>
+      <li><a href="#industries">Industries</a></li>
+      <li><a href="#methodology">Methodology</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav__cta">Get Started</a>
+
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <nav class="nav__mobile" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="#about">About</a>
+    <a href="#capabilities">Solutions</a>
+    <a href="#industries">Industries</a>
+    <a href="#methodology">Methodology</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav__cta">Get Started</a>
+  </nav>
+</header>
+
+
+<!-- ════════════════════════════════════════════════════════
+     HERO
+═════════════════════════════════════════════════════════ -->
+<main>
+<section class="hero" id="hero" aria-label="Hero">
+
+  <!-- Background Video — replace src with your video file -->
+  <video
+    class="hero__video"
+    autoplay muted loop playsinline
+    poster="assets/images/hero-poster.jpg"
+    aria-hidden="true">
+    <source src="assets/videos/hero-bg.mp4" type="video/mp4">
+    <!-- Fallback hosted video (remove in production) -->
+    <source src="https://player.vimeo.com/external/370467553.sd.mp4?s=b4d49b26b6efc1ac30898a29b0d81c2f&profile_id=165" type="video/mp4">
+  </video>
+
+  <div class="hero__overlay" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__accent-line" aria-hidden="true"></div>
+  <div class="hero__particles" id="particles" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <div class="hero__eyebrow">Enterprise eLearning Development</div>
+
+    <h1 class="hero__title">
+      Custom eLearning &amp; Corporate Training<br>
+      That <span class="highlight">Drives</span><br>
+      Real <span class="highlight-core">Performance</span>
+    </h1>
+
+    <p class="hero__sub">
+      Enterprise-grade eLearning development, LMS integration, and SCORM-compliant training solutions that accelerate employee performance and power organizational growth worldwide.
+    </p>
+
+    <div class="hero__actions">
+      <a href="#contact" class="btn btn-primary">Consult with an Expert</a>
+      <a href="#capabilities" class="btn btn-outline">View Solutions</a>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="hero__scroll" aria-hidden="true">
+    <div class="hero__scroll-line"></div>
+    Scroll to explore
+  </div>
+
+  <!-- Quick Stats -->
+  <div class="hero__stats" aria-hidden="true">
+    <div class="hero__stat-item">
+      <div class="hero__stat-num">200<span>+</span></div>
+      <div class="hero__stat-label">Projects Done</div>
+    </div>
+    <div class="hero__stat-item">
+      <div class="hero__stat-num">30<span>+</span></div>
+      <div class="hero__stat-label">Languages</div>
+    </div>
+    <div class="hero__stat-item">
+      <div class="hero__stat-num">10<span>+</span></div>
+      <div class="hero__stat-label">Years Active</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     TRUSTED BY
+═════════════════════════════════════════════════════════ -->
+<div class="trusted">
+  <p class="trusted__label">Trusted by Learning &amp; Development Leaders</p>
+  <div class="trusted__logos">
+    <span class="trusted__logo">HealthPlus</span>
+    <span class="trusted__logo">FinTech Global</span>
+    <span class="trusted__logo">Apex Manufacturing</span>
+    <span class="trusted__logo">EduSystems</span>
+    <span class="trusted__logo">RetailGroup</span>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════════════════
+     ABOUT
+═════════════════════════════════════════════════════════ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about__inner">
+
+      <!-- Text -->
+      <div>
+        <div class="reveal">
+          <div class="tag">About SRUTAM</div>
+          <h2 class="heading-lg">
+            Strategic Partner for<br>
+            <span class="highlight">Corporate eLearning & Digital Learning</span>
+          </h2>
+          <p class="body-lg" style="margin-top: 1.5rem; max-width: 540px;">
+            SRUTAM Solution bridges the gap between complex information and effective knowledge transfer. We are a team of instructional designers and technologists dedicated to delivering measurable training outcomes through enterprise learning solutions.
+          </p>
+        </div>
+        <p class="body-base reveal delay-1" style="margin-top: 1.5rem; max-width: 560px;">
+          From onboarding and regulatory compliance to workforce upskilling, we provide the technical expertise and strategic direction required to deliver results. We build learning ecosystems designed to scale with your business infrastructure, offering SCORM-compliant training and multilingual support.
+        </p>
+        <div class="divider-blue reveal delay-2" style="margin-top: 2.5rem;"></div>
+      </div>
+
+      <!-- Visual Stats Card -->
+      <div class="about__visual reveal-right">
+        <div class="about__frame">
+          <div class="about__frame-inner">
+            <div class="about__frame-bg-num">10</div>
+            <div class="about__stats">
+              <div class="stat">
+                <div class="stat-num" data-count="10" data-suffix="+">10+</div>
+                <div class="stat-label">Years of Experience</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num" data-count="200" data-suffix="+">200+</div>
+                <div class="stat-label">Projects Completed</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num" data-count="100" data-suffix="%">100%</div>
+                <div class="stat-label">Compliance Rate</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num" data-count="30" data-suffix="+">30+</div>
+                <div class="stat-label">Languages Supported</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about__decor" aria-hidden="true"></div>
+        <div class="about__decor-2" aria-hidden="true"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     CAPABILITIES
+═════════════════════════════════════════════════════════ -->
+<section class="capabilities" id="capabilities">
+  <div class="container">
+
+    <div class="capabilities__header">
+      <div class="reveal">
+        <div class="tag">Capabilities</div>
+        <h2 class="heading-lg">
+          Corporate Training &amp; <br>
+          <span class="highlight">Learning Technologies Solutions</span>
+        </h2>
+      </div>
+      <p class="body-base reveal" style="max-width: 380px;">
+        End-to-end eLearning development, LMS solutions, and instructional design services tailored to your industry-specific requirements and performance goals. Delivering SCORM-compliant courses and employee training programs globally.
+      </p>
+    </div>
+
+    <div class="capabilities__grid reveal">
+
+      <div class="service-card">
+        <div class="service-card__num">01</div>
+        <div class="service-card__icon">
+          <div class="icon-box">🎯</div>
+        </div>
+        <h3 class="service-card__title">Custom eLearning Development</h3>
+        <p class="service-card__desc">
+          Interactive, scenario-based modules engineered to engage learners
+          and meet specific performance objectives — built from scratch for your workforce.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">02</div>
+        <div class="service-card__icon">
+          <div class="icon-box">⚙️</div>
+        </div>
+        <h3 class="service-card__title">LMS Integration &amp; Support</h3>
+        <p class="service-card__desc">
+          Comprehensive support for LMS migration and setup including seamless
+          integration, user management, and reporting configuration.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">03</div>
+        <div class="service-card__icon">
+          <div class="icon-box">🎬</div>
+        </div>
+        <h3 class="service-card__title">Video-Based Learning</h3>
+        <p class="service-card__desc">
+          Professional explainer videos, software simulations, and live-action
+          training. We manage the full production lifecycle.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">04</div>
+        <div class="service-card__icon">
+          <div class="icon-box">🌐</div>
+        </div>
+        <h3 class="service-card__title">Localization &amp; Translation</h3>
+        <p class="service-card__desc">
+          We translate and culturally adapt courseware into 30+ languages,
+          ensuring consistency and relevance across global regions.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">05</div>
+        <div class="service-card__icon">
+          <div class="icon-box">✅</div>
+        </div>
+        <h3 class="service-card__title">Compliance &amp; SCORM Training</h3>
+        <p class="service-card__desc">
+          Trackable, engaging compliance training that meets legal standards.
+          We build secure, SCORM-compliant courses designed for retention.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-card__num">06</div>
+        <div class="service-card__icon">
+          <div class="icon-box">📱</div>
+        </div>
+        <h3 class="service-card__title">Mobile &amp; Microlearning</h3>
+        <p class="service-card__desc">
+          Responsive modules designed for the modern workforce — accessible,
+          bite-sized, and optimized for every device.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     STATS MARQUEE BAND
+═════════════════════════════════════════════════════════ -->
+<div class="stats-band" aria-hidden="true">
+  <div class="stats-band__marquee">
+    <!-- Set 1 -->
+    <div class="stats-band__item">
+      <div class="stats-band__num">10+</div>
+      <div class="stats-band__label">Years of Experience</div>
+    </div>
+    <div class="stats-band__divider"></div>
+    <div class="stats-band__item">
+      <div class="stats-band__num">200+</div>
+      <div class="stats-band__label">Projects Completed</div>
+    </div>
+    <div class="stats-band__divider"></div>
+    <div class="stats-band__item">
+      <div class="stats-band__num">100%</div>
+      <div class="stats-band__label">Compliance Rate</div>
+    </div>
+    <div class="stats-band__divider"></div>
+    <div class="stats-band__item">
+      <div class="stats-band__num">30+</div>
+      <div class="stats-band__label">Languages Supported</div>
+    </div>
+    <div class="stats-band__divider"></div>
+    <!-- Set 2 (duplicate for seamless loop) -->
+    <div class="stats-band__item">
+      <div class="stats-band__num">10+</div>
+      <div class="stats-band__label">Years of Experience</div>
+    </div>
+    <div class="stats-band__divider"></div>
+    <div class="stats-band__item">
+      <div class="stats-band__num">200+</div>
+      <div class="stats-band__label">Projects Completed</div>
+    </div>
+    <div class="stats-band__divider"></div>
+    <div class="stats-band__item">
+      <div class="stats-band__num">100%</div>
+      <div class="stats-band__label">Compliance Rate</div>
+    </div>
+    <div class="stats-band__divider"></div>
+    <div class="stats-band__item">
+      <div class="stats-band__num">30+</div>
+      <div class="stats-band__label">Languages Supported</div>
+    </div>
+    <div class="stats-band__divider"></div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════════════════
+     INDUSTRIES
+═════════════════════════════════════════════════════════ -->
+<section class="industries" id="industries">
+  <div class="container">
+
+    <div class="reveal">
+      <div class="tag">Industries</div>
+      <h2 class="heading-lg">
+        Sector-Specific<br>
+        <span class="highlight">Learning Solutions</span>
+      </h2>
+    </div>
+
+    <div class="industries__grid reveal">
+
+      <div class="industry-card">
+        <span class="industry-card__icon">🏥</span>
+        <div class="industry-card__name">Healthcare</div>
+        <p class="industry-card__desc">HIPAA compliance and clinical education for medical professionals.</p>
+      </div>
+
+      <div class="industry-card">
+        <span class="industry-card__icon">💳</span>
+        <div class="industry-card__name">Finance</div>
+        <p class="industry-card__desc">Regulatory compliance and cybersecurity training programs.</p>
+      </div>
+
+      <div class="industry-card">
+        <span class="industry-card__icon">🏭</span>
+        <div class="industry-card__name">Manufacturing</div>
+        <p class="industry-card__desc">OSHA safety standards and equipment operation procedures.</p>
+      </div>
+
+      <div class="industry-card">
+        <span class="industry-card__icon">💻</span>
+        <div class="industry-card__name">IT &amp; Tech</div>
+        <p class="industry-card__desc">Technical onboarding and software proficiency development.</p>
+      </div>
+
+      <div class="industry-card">
+        <span class="industry-card__icon">🛍️</span>
+        <div class="industry-card__name">Retail</div>
+        <p class="industry-card__desc">Sales enablement and product knowledge training.</p>
+      </div>
+
+      <div class="industry-card">
+        <span class="industry-card__icon">🏨</span>
+        <div class="industry-card__name">Hospitality</div>
+        <p class="industry-card__desc">Guest services excellence and food safety protocols.</p>
+      </div>
+
+      <div class="industry-card">
+        <span class="industry-card__icon">🚗</span>
+        <div class="industry-card__name">Automotive</div>
+        <p class="industry-card__desc">Technical skills advancement and dealership operations.</p>
+      </div>
+
+      <div class="industry-card">
+        <span class="industry-card__icon">⚡</span>
+        <div class="industry-card__name">Energy &amp; Utilities</div>
+        <p class="industry-card__desc">Operational safety and regulatory compliance frameworks.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     METHODOLOGY
+═════════════════════════════════════════════════════════ -->
+<section class="methodology" id="methodology">
+  <div class="container">
+
+    <div class="reveal" style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+      <div class="tag">How We Work</div>
+      <h2 class="heading-lg" style="text-align: center;">
+        Our Development <span class="highlight">Lifecycle</span>
+      </h2>
+    </div>
+
+    <div class="methodology__track reveal">
+
+      <div class="method-step">
+        <div class="method-step__num">1</div>
+        <div>
+          <h3 class="method-step__title">Consultation</h3>
+          <p class="method-step__desc">We align on learning objectives, target audience, and technical requirements.</p>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-step__num">2</div>
+        <div>
+          <h3 class="method-step__title">Instructional Design</h3>
+          <p class="method-step__desc">Our team develops storyboards and prototypes to map the learner journey.</p>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-step__num">3</div>
+        <div>
+          <h3 class="method-step__title">Develop</h3>
+          <p class="method-step__desc">We produce assets, record voiceovers, and program interactive modules.</p>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-step__num">4</div>
+        <div>
+          <h3 class="method-step__title">Deployment</h3>
+          <p class="method-step__desc">We manage LMS integration, SCORM testing, and final deployment.</p>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-step__num">5</div>
+        <div>
+          <h3 class="method-step__title">Support</h3>
+          <p class="method-step__desc">Ongoing support and content updates to ensure relevance and impact.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     TESTIMONIALS
+═════════════════════════════════════════════════════════ -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+
+    <div class="reveal">
+      <div class="tag">Client Success</div>
+      <h2 class="heading-lg">
+        What Our Clients <span class="highlight">Say</span>
+      </h2>
+    </div>
+
+    <div class="testimonials__grid">
+
+      <div class="testi-card reveal delay-1">
+        <div class="testi-card__stars">★★★★★</div>
+        <p class="testi-card__quote">
+          "SRUTAM Solution immediately understood our compliance requirements.
+          They delivered a complex safety training module that effectively
+          engaged our entire staff."
+        </p>
+        <div class="testi-card__author">
+          <div class="testi-card__name">Robert Vance</div>
+          <div class="testi-card__role">Safety Director, Apex Manufacturing</div>
+        </div>
+      </div>
+
+      <div class="testi-card reveal delay-2">
+        <div class="testi-card__stars">★★★★★</div>
+        <p class="testi-card__quote">
+          "Migrating our training library to a new LMS was business-critical.
+          The SRUTAM team managed the transition seamlessly with zero downtime."
+        </p>
+        <div class="testi-card__author">
+          <div class="testi-card__name">Anita Desai</div>
+          <div class="testi-card__role">HR Manager, FinTech Global</div>
+        </div>
+      </div>
+
+      <div class="testi-card reveal delay-3">
+        <div class="testi-card__stars">★★★★★</div>
+        <p class="testi-card__quote">
+          "Their instructional design team restructured our onboarding program.
+          New hires are now productive 30% faster than before."
+        </p>
+        <div class="testi-card__author">
+          <div class="testi-card__name">James Wilson</div>
+          <div class="testi-card__role">VP of Operations, RetailGroup</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════════
+     CTA BAND
+═════════════════════════════════════════════════════════ -->
+<div class="cta-band">
+  <div class="cta-band__inner reveal">
+    <h2 class="cta-band__title">
+      Enhance Your Corporate<br>
+      <span class="highlight">Training Strategy</span>
+    </h2>
+    <p class="cta-band__sub">
+      Contact us to discuss your eLearning requirements. We typically
+      respond within one business day.
+    </p>
+    <div class="cta-band__actions">
+      <a href="#contact" class="btn btn-primary">Contact Us Today</a>
+      <a href="#capabilities" class="btn btn-blue-ghost">Explore Solutions</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════════════════
+     CONTACT
+═════════════════════════════════════════════════════════ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact__inner">
+
+      <!-- Info -->
+      <div>
+        <div class="reveal">
+          <div class="tag">Get In Touch</div>
+          <h2 class="heading-lg">
+            Let's Build Something<br>
+            <span class="highlight">Remarkable</span>
+          </h2>
+          <p class="body-base" style="margin-top: 1.25rem; max-width: 440px;">
+            Reach out to discuss your training needs and we'll get back to you
+            within one business day.
+          </p>
+        </div>
+
+        <div class="contact__info-items reveal delay-1">
+          <div class="contact__item">
+            <div class="icon-box">✉</div>
+            <div>
+              <div class="contact__item-label">Email</div>
+              <div class="contact__item-val">hello@srutamsolution.com</div>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="icon-box">☎</div>
+            <div>
+              <div class="contact__item-label">Phone</div>
+              <div class="contact__item-val">+1 (555) 012-6789</div>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="icon-box">📍</div>
+            <div>
+              <div class="contact__item-label">Address</div>
+              <div class="contact__item-val">123 Innovation Drive, Tech Park, Suite 400</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact__form-wrap reveal delay-2">
+        <div class="form-group">
+          <label class="form-label" for="inputName">Full Name</label>
+          <input class="form-input" id="inputName" type="text" placeholder="Your name" autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="inputEmail">Email Address</label>
+          <input class="form-input" id="inputEmail" type="email" placeholder="you@company.com" autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="inputMessage">Message</label>
+          <textarea class="form-textarea" id="inputMessage" placeholder="Describe your training needs..."></textarea>
+        </div>
+        <button class="form-submit" id="submitBtn" type="button">Send Message</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+
+<!-- ════════════════════════════════════════════════════════
+     FOOTER
+═════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+
+      <div>
+        <img src="assets/Logo.png" alt="SRUTAM Solution" class="footer__logo footer__logo--light" />
+        <img src="assets/White Logo.png" alt="SRUTAM Solution" class="footer__logo footer__logo--dark" />
+        <p class="footer__tagline">
+          Enterprise-grade eLearning development and corporate training
+          solutions. Built for performance, scalability, and compliance.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul class="footer__links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#capabilities">Services</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Resources</h4>
+        <ul class="footer__links">
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Help Center</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Legal</h4>
+        <ul class="footer__links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2026 SRUTAM Solution. All rights reserved.</p>
+      <p class="footer__copy">hello@srutamsolution.com</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ════════════════════════════════════════════════════════
+     SCRIPTS
+     Note: type="module" required for import/export syntax.
+     Serve via http:// not file:// (see README).
+═════════════════════════════════════════════════════════ -->
+<!-- Theme Toggle Button -->
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode" title="Toggle Theme">
+  🌙
+</button>
+
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>
